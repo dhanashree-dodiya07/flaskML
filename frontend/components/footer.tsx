@@ -88,7 +88,7 @@ export function Footer() {
 
         <div className="mt-8 pt-8 border-t text-center text-sm text-muted-foreground">
           <p>
-            &copy; {new Date().getFullYear()} CardioX. All rights reserved.
+            &copy; {new Date().getFullYear()} CardioX. All rights reserved. Design & Developed by Dhanashree Dodiya.
           </p>
           <p className="mt-2">
             This tool is for educational purposes only. Always consult a
